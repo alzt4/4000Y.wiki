@@ -171,11 +171,14 @@ A new condition needs to be added to runOnCourse.sh, which will call the right r
 ## Plagiarism_Checker Documentation
 
 ### 'plagiarism_config.sh' Script Usage Documentation
+
 The plagiarism_config.sh script is a utility for managing plagiarism detection profiles. Each profile contains configuration details such as the file path to the plagiarism detection algorithm, the directory of assignment submissions, the output directory for plagiarism reports, and other relevant settings.
-Prerequisites
-Ensure that jq is installed on your system, as the script relies on it for JSON manipulation.
-The script should have execute permissions, which can be set using chmod +x plagiarism_config.sh.
-Basic Commands
+
+#### Prerequisites
+- Ensure that `jq` is installed on your system, as the script relies on it for JSON manipulation.
+- The script should have execute permissions, which can be set using `chmod +x plagiarism_config.sh`.
+
+#### Basic Commands
 1.  	Creating a Profile
 To create a new profile, use the -c flag followed by the profile details. You can provide the details directly on the command line or use the -p flag to enter them interactively.
 Command Line Entry:
