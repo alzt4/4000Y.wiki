@@ -197,7 +197,9 @@ To create a new profile, use the `-c` flag followed by the profile details. You 
 `./plagiarism_config.sh -c myProfile /path/to/algorithm /path/to/assignments /path/to/output true "/path/to/previous /path/to/previous2" "arg1 arg2"`
 
 **Interactive Entry:**
+
 `./plagiarism_config.sh -c -p`
+
 You will be prompted to enter each detail.
  
 ##### 2. Updating a Profile (WIP – will be made more streamlined)
@@ -284,19 +286,22 @@ plagiarism_checker.py is a Python script designed to detect plagiarism in progra
 #### Example Usage
 
 1. **Prepare File Lists**: Create text files containing the paths of the current and previous student submissions. For example:
-`current.txt >>
-/path/to/current/submission1.py
-/path/to/current/submission2.py`
-`previous.txt` >>
-/path/to/previous/submission1.py
-/path/to/previous/submission2.py
+`current.txt >>`
+`/path/to/current/submission1.py`
+`/path/to/current/submission2.py`
+`previous.txt >>`
+`/path/to/previous/submission1.py`
+`/path/to/previous/submission2.py`
  
-Run the Script: Execute the script with the necessary file paths and a desired similarity threshold.
-python3 plagiarism_checker.py current.txt previous.txt output.csv --threshold 0.60
+2. **Run the Script**: Execute the script with the necessary file paths and a desired similarity threshold.
+
+`python3 plagiarism_checker.py current.txt previous.txt /path/to/output/directory --threshold 0.60`
  
-This command will compare the files listed in current.txt and previous.txt, looking for similarities of 60% or more, and output the results to report.csv.
-Output
-The script generates a CSV file (report.csv in the example) containing potential plagiarism cases. The report includes the file names, similarity percentages, and the names of files that match the criteria.
-Note
-Ensure the Python script has the necessary permissions to read all the specified files and write to the output directory.
-The script only reads text files (like .py for Python source code), so ensure the submissions are in a compatible text format.
+- This command will compare the files listed in current.txt and previous.txt, looking for similarities of 60% or more, and output the results to report.csv.
+
+#### Output
+- The script generates a JSON file containing potential plagiarism cases. The report includes the file names, similarity percentages, and the names of files that match the criteria.
+
+#### Note
+- Ensure the Python script has the necessary permissions to read all the specified files and write to the output directory.
+- The script only reads text files (like .py for Python source code), so ensure the submissions are in a compatible text format.
