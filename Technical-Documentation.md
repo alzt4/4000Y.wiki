@@ -92,7 +92,7 @@ EJS file templates are kept in `client/dist/`. Source JS and CSS files for Webpa
 ## Server
 
 ##### Routes
-Routes are stored in `server/routes/` and are imported into `server/app.js`.
+Routes are stored in `server/routes/` and are imported into `server/app.js`. Various endpoints (such as `/assnSubHome`) are mapped to a route, which may then pull an EJS file template in Client and then insert the appropriate data in after fetching it from the database.
 
 ##### Database Connections
 `server/knexfile.js` holds the database configuration. See [the user manual](#) for more information. 
