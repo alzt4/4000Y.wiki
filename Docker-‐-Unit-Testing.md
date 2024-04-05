@@ -1,5 +1,3 @@
-# Docker- Unit Testing
-
 The actual running of tests are done in Docker containers. We have a number of scripts written to facilitate this: runDockerPy.sh, runDockerCpp.sh, and runOnCourse.sh. 
 
 The two runDocker scripts run on a single student’s directory, and dumps a result jsonfile in it. The result json filename is automatically set to the name of the directory it is in, which should be the student’s name. 
