@@ -1,5 +1,3 @@
-# Plagiarism_Checker Documentation
-
 ### 'plagiarism_config.sh' Script Usage Documentation
 
 The plagiarism_config.sh script is a utility for managing plagiarism detection profiles. Each profile contains configuration details such as the file path to the plagiarism detection algorithm, the directory of assignment submissions, the output directory for plagiarism reports, and other relevant settings.
