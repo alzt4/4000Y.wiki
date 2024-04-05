@@ -8,5 +8,5 @@ Welcome to the Submitly Wiki.
 
 ### Systems Manual / Systems Documentation
 - [Docker - Unit Testing](Docker-‐-Unit-Testing)
-- [Plagiarism Checker](#useful-links-with-tips--tricks)
+- [Plagiarism Checker](Plagiarism-Checker-Documentation)
 - [Backend Technical Documentation](#useful-stack-overflow-questions--answers)
