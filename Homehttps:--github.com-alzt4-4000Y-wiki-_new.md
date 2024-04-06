@@ -1,3 +1,7 @@
+
+![logo](https://github.com/alzt4/4000Y/assets/75085069/8667c3be-7f8a-4b38-92fd-4c3cac4aff83)
+
+
 Welcome to the Submitly Wiki. 
 
 ### User Manual 
