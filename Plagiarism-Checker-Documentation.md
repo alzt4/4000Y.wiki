@@ -11,7 +11,7 @@ The plagiarism_config.sh script is a utility for managing plagiarism detection p
 To create a new profile, use the `-c` flag followed by the profile details. You can provide the details directly on the command line or use the `-p` flag to enter them interactively (you will be prompted for each entry).
 
 **Command Line Entry:**
-`./plagiarism_config.sh -c <profile_name> <algorithm_filepath> <assignment_directory> <output_directory> <has_individual_output> <previous_submission_directories> <other_arguments>`
+`./plagiarism_config.sh -c <profile_name> <algorithm_filepath> <assignment_directory> <output_directory> <previous_submission_directories> <other_arguments>`
 - **profile_name**: The name of the profile.
 - **algorithm_filepath**: Path to the plagiarism detection algorithm script.
 - **assignment_directory**: Directory where the current assignments are stored.
