@@ -1,8 +1,7 @@
 Welcome to the Submitly Wiki. 
 
 ### User Manual 
-- [Setting up Submitly on your own system](#examples)
-- [Initial Setup](#useful-links-with-tips--tricks)
+- [Initial Setup](Setting-up-Submitly-on-your-own-system)
 - [Assignments and Courses - For Instructors](#useful-stack-overflow-questions--answers)
 - [Assignment Submissions - For Students](#useful-stack-overflow-questions--answers)
 
