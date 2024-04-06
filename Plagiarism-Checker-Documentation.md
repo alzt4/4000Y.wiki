@@ -11,18 +11,17 @@ The plagiarism_config.sh script is a utility for managing plagiarism detection p
 To create a new profile, use the `-c` flag followed by the profile details. You can provide the details directly on the command line or use the `-p` flag to enter them interactively (you will be prompted for each entry).
 
 **Command Line Entry:**
-`./plagiarism_config.sh -c <profile_name> <algorithm_filepath> <assignment_directory> <output_directory> <previous_submission_directories> <other_arguments>`
+`./plagiarism_config.sh -c <profile_name> <algorithm_filepath> <assignment_directory> <output_directory> <previous_submission_directories> ,,  <other_arguments>`
 - **profile_name**: The name of the profile.
 - **algorithm_filepath**: Path to the plagiarism detection algorithm script.
 - **assignment_directory**: Directory where the current assignments are stored.
 - **output_directory**: Directory where the plagiarism reports should be saved.
-- **has_individual_output**: Boolean value (true or false) indicating whether the algorithm produces individual output files.
-- **previous_submission_directories**: Space-separated list of directories containing previous submissions for plagiarism comparison.
+- **previous_submission_directories**: Comma-separated list of directories containing previous submissions for plagiarism comparison.
 - **other_arguments**: Additional arguments required by the plagiarism detection algorithm. You would enter these arguments in order as if you were entering it to run the plagiarism detection algorithm on the command line.
 
 **Example Usage**
 
-`./plagiarism_config.sh -c myProfile /path/to/algorithm /path/to/assignments /path/to/output true "/path/to/previous /path/to/previous2" "arg1 arg2"`
+`./plagiarism_config.sh -c myProfile /path/to/algorithm /path/to/assignments /path/to/output /path/to/previous /path/to/previous2 ,, arg1 arg2`
 
 **Interactive Entry:**
 
@@ -30,20 +29,29 @@ To create a new profile, use the `-c` flag followed by the profile details. You 
 
 You will be prompted to enter each detail.
  
-##### 2. Updating a Profile (WIP – will be made more streamlined)
-To update an existing profile, use the `-u` flag followed by the profile name. You can update the profile details interactively.
+##### 2. Updating a Profile
+To update an existing profile, use the `-u` flag followed by the profile details. You can update the profile details interactively using the `-p` flag as well.
 
-`./plagiarism_config.sh -u <profile_name>`
+`./plagiarism_config.sh -u <profile_name> <algorithm_filepath> <assignment_directory> <output_directory> <previous_submission_directories> ,,  <other_arguments>`
 
-You will be prompted to enter the new details for the specified profile.
+The command line entry works exactly like the `-c` flag, however the command will fail to execute if the profile_name given does not exist in the profile.
+
+**Interactive Entry:**
+
+`./plagiarism_config.sh -u -p <profile_name>`
+
+You will be prompted to enter the new details for the specified profile. Simply return if you would like to keep an entry the same.
  
 ##### 3. Deleting a Profile
 To delete a profile, use the `-d` flag followed by the profile name. This will remove the specified profile from the configuration.
 `./plagiarism_config.sh -d <profile_name>`
  
 ##### 4. Viewing Profiles (WIP)
+
 To view all profiles, use the `-v` flag. This will simply display the raw 'profiles.json' file to the console
 `./plagiarism_config.sh -v`
+
+To view a 
 
 ### 'plagiarism_launcher.sh' Script Usage Documentation
 The plagiarism_launcher.sh script is designed to run a plagiarism detection algorithm based on predefined profiles stored in a configuration file ('profiles.json'). This script facilitates the automation of plagiarism checks by utilizing the configurations and paths defined in each profile.
