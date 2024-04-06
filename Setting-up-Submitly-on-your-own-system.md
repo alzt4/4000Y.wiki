@@ -14,6 +14,8 @@ A clean, fresh install of Debian 12 is recommended.
     git clone https://github.com/alzt4/4000Y/
   ```
 * Initialize a mySQL server and import the provided .sql file in the repository. Take note of the URL of the server as this will be used later.
+* In `server/knexfile.js`, configure the host, port and credentials of the mySQL server in the `development` configuration
+![image](https://github.com/alzt4/4000Y/assets/75085069/fc591371-2df9-4590-9c2b-1d2ab48bbd6a)
 * Compile the required JS files by doing the following:
   * cd to `/server/`
   * Run the following command:
