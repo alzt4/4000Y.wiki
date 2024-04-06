@@ -14,3 +14,17 @@ You can [create](#Creating), edit and delete assignments here.
 
 ## Manage Courses
 ![image](https://github.com/alzt4/4000Y/assets/75085069/5cfc06de-994d-4039-9f64-cd27824e477c)
+
+## Creating an assignment
+![image](https://github.com/alzt4/4000Y/assets/75085069/6abbb134-bd22-41db-acca-cd8c6fec483d)
+
+You can specify required files for an assignment by clicking 'Add' next to 'Required Files'. 
+
+![image](https://github.com/alzt4/4000Y/assets/75085069/c0ccdda5-ca38-48bf-b858-a19934b123f8)
+
+You can attach a single unit test to an assignment by clicking 'Add' next to 'Unit Test'. Please ensure that the unit test attached is of .py or .cpp format.
+
+![image](https://github.com/alzt4/4000Y/assets/75085069/addb2ca0-14f9-46de-8546-bb3cd0e7708f)
+
+
+
