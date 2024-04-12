@@ -133,10 +133,15 @@ plagiarism_checker.py is a Python script designed to detect plagiarism in progra
 
 1. **Prepare File Lists**: Create text files containing the paths of the current and previous student submissions. For example:
 `current.txt >>`
+
 `/path/to/current/submission1.py`
+
 `/path/to/current/submission2.py`
+
 `previous.txt >>`
+
 `/path/to/previous/submission1.py`
+
 `/path/to/previous/submission2.py`
  
 2. **Run the Script**: Execute the script with the necessary file paths and a desired similarity threshold.
